@@ -12,7 +12,7 @@ import {
   BookMarked, 
   BarChart2, 
   Folder, 
-  Youtube, 
+  Video, 
   RotateCw, 
   Calendar, 
   ChevronRight, 
@@ -894,7 +894,7 @@ function App() {
                   <div key={b.id} className={`glass-card bookmark-card ${b.is_completed ? 'completed' : ''} ${b.type}`}>
                     <div className="bookmark-info">
                       <div className="bookmark-icon-box">
-                        {b.type === "youtube" ? <Youtube size={20} /> : <FileText size={20} />}
+                        {b.type === "youtube" ? <Video size={20} /> : <FileText size={20} />}
                       </div>
                       <div className="bookmark-text">
                         <h4 className="bookmark-title" title={b.title}>{b.title}</h4>
